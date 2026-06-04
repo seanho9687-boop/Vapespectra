@@ -1,0 +1,32 @@
+# VapeSpectra - Predictive MS/MS Matching & Risk Assessment for Vape Compounds
+# Install: pip install -r requirements.txt
+
+# Core cheminformatics
+rdkit              # Molecular handling, fingerprints, descriptors
+
+# Spectral matching
+matchms>=0.18      # Spectral similarity scoring (cosine, etc.)
+
+# Machine learning
+scikit-learn>=1.3  # Random Forest, k-NN, metrics
+numpy>=1.24
+pandas>=2.0
+
+# Data collection
+requests           # PubChem REST API calls
+
+# Visualisation
+matplotlib>=3.7
+seaborn>=0.12
+
+# Web interface
+streamlit>=1.28
+
+# PDF report generation
+fpdf2>=2.7
+
+# Database
+# sqlite3 is built-in to Python
+
+# Optional - for study modules
+jupyter            # Run study notebooks

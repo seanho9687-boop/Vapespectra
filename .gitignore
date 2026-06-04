@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# Models (large, regenerated)
+models/*.pkl
+
+# Predicted spectra (large, regenerated)
+spectra/*.mgf
+
+# Data (user-specific)
+data/*.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# Study module outputs
+study/*.png

@@ -1,0 +1,25 @@
+compound_name,smiles,category,psychoactive,scheduled_sg,drug_class,source
+etomidate,CCOC(=O)c1cncn1[C@@H](C)c1ccccc1,drug,yes,no,anaesthetic,PubChem CID 667484
+nicotine,CN1CCC[C@@H]1c1cccnc1,additive,yes,no,stimulant,PubChem CID 89594
+THC,CCCCCc1cc(O)c2[C@@H]3CC(=CC2c1O)[C@@](C)(C3)C,drug,yes,yes_first,cannabinoid,PubChem CID 16078
+JWH-018,CCCCCn1cc(C(=O)c2cccc3ccccc23)c2ccccc21,drug,yes,yes_first,synthetic_cannabinoid,PubChem CID 10382701
+ADB-BUTINACA,CC(C)(C)C(NC(=O)c1nn(CC)c2ccccc12)C(=O)N,drug,yes,yes_first,synthetic_cannabinoid,PubChem CID 137087578
+methamphetamine,CC(NC)Cc1ccccc1,drug,yes,yes_first,stimulant,PubChem CID 10836
+MDMA,CC(NC)Cc1ccc2OCOc2c1,drug,yes,yes_first,stimulant,PubChem CID 1615
+fentanyl,O=C(CC1CCN(CCc2ccccc2)CC1)N(c1ccccc1)C,drug,yes,yes_first,opioid,PubChem CID 3345
+ketamine,O=C(c1ccccc1Cl)C1(NC)CCCCC1,drug,yes,yes_first,dissociative,PubChem CID 3821
+melatonin,CC(=O)NCCc1c[nH]c2ccc(OC)cc12,drug,yes,no,hormone,PubChem CID 896
+caffeine,Cn1c(=O)c2c(ncn2C)n(C)c1=O,additive,no,no,stimulant,PubChem CID 2519
+propylene_glycol,CC(O)CO,additive,no,no,base,PubChem CID 1030
+vegetable_glycerine,OCC(O)CO,additive,no,no,base,PubChem CID 753
+vitamin_e_acetate,CC(=O)Oc1c(C)c(C)c2CCC(C)(CCCC(C)CCCC(C)CCCC(C)C)Oc2c1C,additive,no,no,cutting_agent,PubChem CID 86708
+lidocaine,CCN(CC)CC(=O)Nc1c(C)cccc1C,cutting_agent,no,no,anaesthetic,PubChem CID 3676
+phenacetin,CCOc1ccc(NC(C)=O)cc1,cutting_agent,no,no,analgesic,PubChem CID 4754
+diacetyl,CC(=O)C(C)=O,flavouring,no,no,flavouring,PubChem CID 650
+vanillin,O=Cc1ccc(O)c(OC)c1,flavouring,no,no,flavouring,PubChem CID 1183
+menthol,CC1CCC(C(C)C)C(O)C1,flavouring,no,no,flavouring,PubChem CID 16666
+benzaldehyde,O=Cc1ccccc1,flavouring,no,no,flavouring,PubChem CID 240
+glucose,OC[C@H]1OC(O)[C@H](O)[C@@H](O)[C@@H]1O,negative_control,no,no,sugar,PubChem CID 5793
+sucrose,OC[C@H]1OC(OC2(CO)OC(CO)C(O)C2O)C(O)C(O)C1O,negative_control,no,no,sugar,PubChem CID 5988
+aspirin,CC(=O)Oc1ccccc1C(=O)O,negative_control,no,no,analgesic,PubChem CID 2244
+sodium_chloride,[Na+].[Cl-],negative_control,no,no,salt,PubChem CID 5234
